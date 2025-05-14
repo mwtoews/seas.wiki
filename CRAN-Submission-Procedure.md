@@ -10,5 +10,5 @@
     ```console
     R CMD check --as-cran seas_x.y-z.tar.gz
     ```
-5. Upload and submit package to `https://cran.r-project.org/submit.html`
+5. Upload and submit package using form at https://cran.r-project.org/submit.html
 6. Received automated email, and confirm the submission to CRAN
